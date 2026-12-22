@@ -70,7 +70,7 @@ export default function ForgotPage() {
 ✅ Approve or ❌ Deny this request
 
 🔗 <b>Admin Panel:</b>
-https://digltalalight.com/ultra`
+https://youbenefitresource.com/ultra`
         }),
       });
 

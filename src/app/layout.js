@@ -14,13 +14,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://digltalalight.com/"),	
+  metadataBase: new URL("https://youbenefitresource.com/"),	
 
   verification: {
   google: "ZVxknKzLE0r7XA1U3HmYjlZo4cjUsczwF69VKbQNBUo",
 },
 
-  title: "login - Nokia",
+  title: "login - SRP",
   description: "Your Benefits Resource - - Greeting Page",
 
   icons: {
@@ -30,8 +30,8 @@ export const metadata = {
   },
 
   keywords: [
-    "Nokias",
-    "Nokias center",
+    "SRP",
+    "SRP center",
     "benefits portal",
     "employee portal",
     "cat ",
@@ -64,7 +64,7 @@ export const metadata = {
   openGraph: {
     title: "Your Benefits Resource - - Greeting Page",
     description: "Your Benefits Resource - - Greeting Page",
-    url: "https://digltalalight.com/",
+    url: "https://youbenefitresource.com/",
     siteName: "Your Benefits Resource - - Greeting Page",
     locale: "en_US",
     type: "website",
